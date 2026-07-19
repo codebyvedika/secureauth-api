@@ -1,6 +1,6 @@
 # SecureAuth API
 
-**Live API**: https://secureauth-api-production.up.railway.app/docs
+**Live API**: https://secureauth-api-production-ff18.up.railway.app/docs
 
 A production-style Role-Based Access Control (RBAC) system built with FastAPI, featuring JWT authentication, refresh tokens, and full audit logging of user and admin actions.
 
